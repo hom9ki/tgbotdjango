@@ -11,6 +11,8 @@ from ..utils.logging import logger
 
 
 class GoodsMovementReport(BaseProcessingFiles):
+    """Класс для обработки отчета о ежедневном движении товаров"""
+
     def __init__(self, file_bytes: bytes, file_name: str):
         super().__init__(file_bytes, file_name)
         self._processed_data = None

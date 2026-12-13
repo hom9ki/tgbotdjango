@@ -297,6 +297,7 @@ def build_res_mask(df, name):
 
 
 def processing(files_path, save_name, nomen_df):
+    """Обработчик сводящий данных о продажах"""
     df_conf = {
         'Продажи': {'header': [1, 2]},
         'ЦС': {'usecols': lambda x: x != 'Проведен'},

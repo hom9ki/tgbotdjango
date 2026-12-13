@@ -31,6 +31,7 @@ def build_file(df: pd.DataFrame) -> bytes:
     return buffer.getvalue()
 
 def get_multiplicity():
+    """Обработчик для получения кратности"""
     data = get_data()
     df = create_df(data)
     return build_file(df)

@@ -76,6 +76,7 @@ def clean_data(df):
 
 
 def set_multiplicity(file):
+    """Обработчик сохранения кратности."""
     keys = open_file(file)
     nom_by_key = _lookup_nomenclature(list(keys.keys()), batch_size=500)
     result = save_to_db(keys, nom_by_key)

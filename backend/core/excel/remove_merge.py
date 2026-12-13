@@ -4,6 +4,7 @@ from openpyxl import load_workbook
 
 
 def remove_merge(file_bytes: bytes, file_name: str):
+    """Разбивает объединённые ячейки в Excel-файле."""
     wb = load_workbook(io.BytesIO(file_bytes))
     ws = wb.active
 
@@ -15,11 +16,9 @@ def remove_merge(file_bytes: bytes, file_name: str):
     max_col = ws.max_column
 
     for col in range(1, max_col + 1):
-
         value1 = ws.cell(row=1, column=col).value or ''
         value2 = ws.cell(row=2, column=col).value or ''
         value3 = ws.cell(row=3, column=col).value or ''
-
 
         result = f'{value1} {value2} {value3}'.strip()
 

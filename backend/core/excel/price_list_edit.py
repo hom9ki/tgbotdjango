@@ -8,6 +8,7 @@ from .base_processing_files import BaseProcessingFiles
 
 
 class PriceListEdit(BaseProcessingFiles):
+    """Обработчик прайс-листа."""
     __PRICE_SETTINGS = PRICE_SETTINGS
     __PRICE_NAMES = PRICE_NAMES
     __ENCODINGS = ['utf-8', 'cp1251', 'windows-1251', 'iso-8859-1', 'latin1']

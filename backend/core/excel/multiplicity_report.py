@@ -15,6 +15,7 @@ def find_kit(product: str) -> bool:
 
 
 class MultiplicityReport(BaseProcessingFiles):
+    """Класс для обработки кратности товаров в файле."""
 
     def __init__(self, file_bytes: bytes, file_name: str):
         super().__init__(file_bytes, file_name)

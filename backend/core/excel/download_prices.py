@@ -285,6 +285,7 @@ def save_mail_data(save_dir, filename, from_header, msg_date_utc, mails):
 
 
 def download_prices_from_email():
+    """Обработчик писем полученных по почте. Отправляет письмо с результатами на выбранный адрес."""
     email_login = MAIL_LOGIN
     email_password = MAIL_PASSWORD
     print(f'Данные почты получены {email_login}, {email_password}')

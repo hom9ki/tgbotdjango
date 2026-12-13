@@ -137,6 +137,7 @@ def save_multiplicity(objects: list):
 
 
 def processing(file):
+    """Обработчик сохранения номенклатуры из файла."""
     df = open_file(file)
     result = save_to_db(df)
     save_multiplicity(result['objects'])
